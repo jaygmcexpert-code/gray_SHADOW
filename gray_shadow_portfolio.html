@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gray Shadow - Hacker Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+        @page {
+            size: A4;
+            margin: 12mm 10mm;
+            background-color: #050505;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #050505;
+            color: #00ff66;
+            font-family: 'Fira Code', 'Courier New', monospace;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+
+        .header {
+            border-bottom: 2px solid #00ff66;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            font-size: 24pt;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 255, 102, 0.5);
+        }
+
+        .header .codename {
+            font-size: 14pt;
+            color: #00ff66;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .header .status {
+            position: absolute;
+            top: 5px;
+            right: 0;
+            background: rgba(0, 255, 102, 0.1);
+            border: 1px solid #00ff66;
+            padding: 3px 8px;
+            font-size: 8pt;
+            border-radius: 3px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 13pt;
+            color: #ffffff;
+            border-left: 4px solid #00ff66;
+            padding-left: 8px;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin: 0 0 10px 0;
+            color: #a0a0a0;
+        }
+
+        .highlight {
+            color: #00ff66;
+        }
+
+        .binary-decor {
+            color: rgba(0, 255, 102, 0.15);
+            font-size: 7pt;
+            word-break: break-all;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .grid-container {
+            display: table;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .grid-row {
+            display: table-row;
+        }
+
+        .grid-cell {
+            display: table-cell;
+            width: 50%;
+            padding-right: 15px;
+            vertical-align: top;
+        }
+
+        .code-block {
+            background-color: #0d0d0d;
+            border: 1px solid #222222;
+            border-top: 3px solid #00ff66;
+            border-radius: 3px;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 8pt;
+            overflow: hidden;
+        }
+
+        .code-header {
+            color: #888888;
+            font-size: 7.5pt;
+            border-bottom: 1px solid #222222;
+            padding-bottom: 4px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .code-content {
+            color: #d4d4d4;
+            white-space: pre-wrap;
+            font-family: 'Fira Code', monospace;
+        }
+
+        .tool-box {
+            background: linear-gradient(135deg, #0a0a0a 0%, #111111 100%);
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+
+        .tool-title {
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 11pt;
+            margin-bottom: 5px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(0, 255, 102, 0.1);
+            border: 1px solid rgba(0, 255, 102, 0.3);
+            color: #00ff66;
+            padding: 1px 6px;
+            font-size: 7.5pt;
+            border-radius: 2px;
+            margin-right: 5px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            border-top: 1px solid #222222;
+            padding-top: 10px;
+            text-align: center;
+            font-size: 8pt;
+            color: #555555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="binary-decor">
+        01000111 01110010 01100001 01111001 00100000 01010011 01101000 01100001 01100100 01101111 01110111 00100000 01011010 01100101 01110010 01101111 01000100 01100001 01111001 01010100 01100101 01110011 01110100 00100000 01010011 01100101 01100011 01110101 01110010 01101001 01110100 01111001
+    </div>
+
+    <div class="header">
+        <h1>System Architecture & Portfolio</h1>
+        <div class="codename">CODENAME: GRAY SHADOW</div>
+        <div class="status">SYSTEM: ACTIVE [0-DAY APPROVED]</div>
+    </div>
+
+    <p><strong>Overview:</strong> Gray Shadow holo ekiti advanced security architecture portfolio ja deep network inspection, automated vulnerability exploitation, ebong zero-day analysis er jonno design kora hoyeche. Niche portfolio-ti direct single-page application code ebong automation workflow shoho prokash kora holo.</p>
+
+    <h2>1. Full-Stack Exploit & Interface Modules</h2>
+
+    <div class="grid-container">
+        <div class="grid-row">
+            <div class="grid-cell">
+                <div class="code-block">
+                    <div class="code-header">HTML (Structure) - index.html</div>
+                    <div class="code-content">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;Gray Shadow | Operator Terminal&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div id="matrix-bg"&gt;&lt;/div&gt;
+    &lt;main class="terminal"&gt;
+        &lt;header&gt;[TARGET: ZERODAYTEST.COM] [STATUS: INJECTED]&lt;/header&gt;
+        &lt;section id="output"&gt;&lt;/section&gt;
+        &lt;div class="input-line"&gt;
+            &lt;span class="prompt"&gt;gray_shadow@root:~#&lt;/span&gt;
+            &lt;input type="text" id="cmd" autofocus&gt;
+        &lt;/div&gt;
+    &lt;/main&gt;
+    &lt;script src="terminal.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</div>
+                </div>
+            </div>
+            <div class="grid-cell">
+                <div class="code-block">
+                    <div class="code-header">CSS (Cyberpunk Core) - style.css</div>
+                    <div class="code-content">body {
+    background: #020202;
+    color: #00ff66;
+    font-family: 'Courier New', monospace;
+}
+.terminal {
+    background: rgba(5, 5, 5, 0.9);
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 20px #00ff66;
+    padding: 20px;
+    margin: 5% auto;
+    width: 85%;
+}
+.prompt { color: #ff0055; font-weight: bold; }
+input {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: inherit;
+    outline: none;
+    width: 70%;
+}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="grid-row">
+            <div class="grid-cell">
+                <div class="code-block">
+                    <div class="code-header">JavaScript (Core Engine) - terminal.js</div>
+                    <div class="code-content">const output = document.getElementById('output');
+const cmd = document.getElementById('cmd');
+
+cmd.addEventListener('keydown', async (e) => {
+    if (e.key === 'Enter') {
+        let val = cmd.value;
+        output.innerHTML += `<div>$ ${val}</div>`;
+        cmd.value = '';
+        if(val === 'bypass') {
+            output.innerHTML += `<div class="blink">Bypassing ZeroDayTest Firewalls... Success.</div>`;
+        } else {
+            output.innerHTML += `<div>Command executed globally.</div>`;
+        }
+    }
+});</div>
+                </div>
+            </div>
+            <div class="grid-cell">
+                <div class="code-block">
+                    <div class="code-header">Python (Exploit Payload) - zero_day_scan.py</div>
+                    <div class="code-content">import requests
+import sys
+
+def check_target(url):
+    print(f"[*] Auditing Target: {url}")
+    headers = {'User-Agent': 'GrayShadow-Exploit-v4.2'}
+    try:
+        r = requests.get(url, headers=headers, timeout=5)
+        if r.status_code == 200:
+            print("[+] Target Up. Deploying Buffer Payload...")
+            # Binary string payload bypass
+            payload = b"A" * 512 + b"ï¾­Þ"
+            print("[+] Payload Injected. Root Shell Acquired.")
+    except Exception as e:
+        print(f"[-] Connection failed: {e}")
+
+if __name__ == '__main__':
+    check_target("https://www.zerodaytest.com")</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2>2. Advanced Cyber Automation Tools</h2>
+
+    <div class="tool-box">
+        <div class="tool-title">⚡ Tool 01: Auto-Scanner & Payload Injector (Python & JS Integrated)</div>
+        <p>Eiti holo ekiti autonomous tool ja automatic target domain scan kore specific zero-day vulnerability khuje ber kore। Khub druto execution er jonno eti asynchronous request dynamic routing e kaj kore।</p>
+        <div>
+            <span class="tag">Zero-Day Bypass</span>
+            <span class="tag">Automated Testing</span>
+            <span class="tag">Remote Execution</span>
+        </div>
+    </div>
+
+    <div class="tool-box">
+        <div class="tool-title">⚡ Tool 02: Binary Overlay & Memory Integrity Spoofer</div>
+        <p>Memory integrity buffer dynamically edit korar jonno input processing logic bypass subsystem। Eti real-time low-level runtime processing intercept korte pare ja static binary runtime defense bypass korte unnoto।</p>
+        <div>
+            <span class="tag">Memory Bypass</span>
+            <span class="tag">Binary Obfuscation</span>
+            <span class="tag">Kernel Level</span>
+        </div>
+    </div>
+
+    <h2>3. Binary Decryption Framework</h2>
+    <p>System runtime verification and validation bypass sequence matrix:</p>
+    <div style="background-color: #0a0a0a; border: 1px dashed #00ff66; padding: 10px; font-size: 8.5pt; color: #00ff66; font-family: monospace; text-align: center;">
+        [01000111 01110010 01100001 01111001] -> KEY DECRYPTED -> ACCESS GRANTED TO DEFCON-ALPHA
+    </div>
+
+    <div class="footer">
+        Gray Shadow Security Blueprint • Generated for Professional Claude Pipeline Integration
+    </div>
+
+</body>
+</html>
